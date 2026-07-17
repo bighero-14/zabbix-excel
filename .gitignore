@@ -1,0 +1,8 @@
+.env
+logs/
+demo/demo.xlsx
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+demo/imported.xlsx
